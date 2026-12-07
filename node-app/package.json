@@ -1,0 +1,10 @@
+
+{
+  "name": "assignment-3-node-app",
+  "version": "1.0.0",
+  "description": "Node.js application for GitHub Actions matrix testing",
+  "main": "app.js",
+  "scripts": {
+    "test": "node app.test.js"
+  }
+}
